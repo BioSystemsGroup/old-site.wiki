@@ -1,5 +1,5 @@
 
-n. [[domain]]domain of discourse - The set of concepts, the lexicon, involved for adequately discussing or understanding a theory, explanation, model, hypothesis, etc.
+n. <<domain>>domain of discourse - The set of concepts, the lexicon, involved for adequately discussing or understanding a theory, explanation, model, hypothesis, etc.
 
 n. conceptual model - an organization of concepts (a subset of the domain of discourse), showing which concepts are related and how they are related.  A conceptual model relies on prior knowledge and understanding of the domain and can be informal or formal.  Conceptual models can be weak or strong analogies to their referents.  The weak-strong axis is orthogonal to the formality axis.  But analogical weaknesses become more obvious as formality increases.  But formal models are not necessarily strong analogies.
 
