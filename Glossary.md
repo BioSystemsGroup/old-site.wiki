@@ -1,4 +1,4 @@
-n. [domain of discourse](#domain) - The set of concepts, the lexicon, involved for adequately discussing or understanding a theory, explanation, model, hypothesis, etc.
+n. (#domain)domain of discourse - The set of concepts, the lexicon, involved for adequately discussing or understanding a theory, explanation, model, hypothesis, etc.
 
 n. conceptual model - an organization of concepts (a subset of the domain of discourse), showing which concepts are related and how they are related.  A conceptual model relies on prior knowledge and understanding of the domain and can be informal or formal.  Conceptual models can be weak or strong analogies to their referents.  The weak-strong axis is orthogonal to the formality axis.  But analogical weaknesses become more obvious as formality increases.  But formal models are not necessarily strong analogies.
 
@@ -148,7 +148,7 @@ n. hysteresis:
     the degree to which a system is dependent on its previous states; the sum of all metastable states of a system.
 v. inherit:
     to obtain or receive a characteristic or thing from a predecessor or ancestor.
-n. [inscription error](#inscription-error):
+n. (#inscription-error)inscription error:
     the error of inscribing a set of characteristics into a representation and then observing those characteristics or their direct consequences from the system as an independent empirical discovery or result. Technically, inscription error is the conflation of experimentation (discovering characteristics of a device) with verification (ensuring that a synthetic device does what you designed it to do).
 n. interaction:
     mutual influence or the reciprocal actions between more than one entity.
