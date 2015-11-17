@@ -148,7 +148,7 @@ n. hysteresis:
     the degree to which a system is dependent on its previous states; the sum of all metastable states of a system.
 v. inherit:
     to obtain or receive a characteristic or thing from a predecessor or ancestor.
-n. inscription error:
+n. [inscription error](#inscription-error):
     the error of inscribing a set of characteristics into a representation and then observing those characteristics or their direct consequences from the system as an independent empirical discovery or result. Technically, inscription error is the conflation of experimentation (discovering characteristics of a device) with verification (ensuring that a synthetic device does what you designed it to do).
 n. interaction:
     mutual influence or the reciprocal actions between more than one entity.
@@ -286,50 +286,3 @@ n. verity:
     Notes: Verity is distinguishable from validity. Verity targets ontological truth, regardless of any arguments or belief. Validity targets effective formal systems and conclusions that follow from premises. The result is that, in M&S, verification becomes the incontrovertible differences between a model and its implementation whereas validation becomes the arguable relationship between a representation and reality. One cannot verify a representation against reality because of the ontological wall. One can only validate a representation against reality. However, one can verify one representation against another. One can also validate one representation against another. Validation can be considered a weak type of verification or verification can be considered a strong type of validation. So, although they are distinguishable, they both target the same issue: trust. 
 n. weak bisimulation
     two modules whose sets of state transitions have nonzero intersection. I.e. the two modules share a common subset of state transitions. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[test anchor](#test-anchor) Does this work?
