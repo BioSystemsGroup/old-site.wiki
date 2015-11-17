@@ -149,8 +149,8 @@ n. hysteresis:
     the degree to which a system is dependent on its previous states; the sum of all metastable states of a system.
 v. inherit:
     to obtain or receive a characteristic or thing from a predecessor or ancestor.
-####inscription error#
-n. inscription error:
+
+n. <div id="#inscription-error">inscription error</div>:
     the error of inscribing a set of characteristics into a representation and then observing those characteristics or their direct consequences from the system as an independent empirical discovery or result. Technically, inscription error is the conflation of experimentation (discovering characteristics of a device) with verification (ensuring that a synthetic device does what you designed it to do).
 n. interaction:
     mutual influence or the reciprocal actions between more than one entity.
